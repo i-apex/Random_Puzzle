@@ -2,7 +2,6 @@ Revert to 5 commits(in the same branch) before to get the clue 2 location:
 
 go 4 commit back 
 
-go 3 commit back 
 
 
 
