@@ -1,0 +1,11 @@
+Revert to 5 commits(in the same branch) before to get the clue 2 location:
+
+go 4 commit back 
+
+go 3 commit back 
+
+go 2 commit back 
+
+go 1 commit back 
+
+Clue 2 location: Branch: Silver, filename: mythos
