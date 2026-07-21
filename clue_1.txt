@@ -8,4 +8,3 @@ go 2 commit back
 
 go 1 commit back 
 
-Clue 2 location: Branch: Silver, filename: mythos
